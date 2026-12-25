@@ -1,0 +1,1 @@
+import{t as e}from"./tiny-cookie.MtMZgmug.js";import{n as t}from"./constants.DcFoqcYx.js";function n(){return e(t.secureCookieName)??e(t.cookieName)??``}export{n as t};

@@ -1,0 +1,11 @@
+import{i as e}from"./rolldown-runtime.9C0vUP4u.js";import{w as t}from"./vendor-es-toolkit.Cx1pY10s.js";import{r as n}from"./mobxreact.esm.DU7OAG4b.js";import{l as r,r as i}from"./vendor-styled.BwgTP6aH.js";import{t as a}from"./useTranslation.BGtxQGIs.js";import{w as o}from"./Button.CzFKK27X.js";import{r as s}from"./ProsemirrorHelper.BTcVvuHm.js";import{s as c}from"./styles.cFejLbLY.js";import{t as l}from"./breakpoint.B4tC4E7T.js";import{t as u}from"./ProsemirrorDataHelper.VjKn5jkM.js";import{r as d}from"./validations.Bh5AmdVV.js";import{t as f}from"./Editor.Dq1fpzby.js";import{t as p}from"./LoadingIndicator.BhZ2Z64b.js";import{t as m}from"./Text.Dss-IlXm.js";import{t as h}from"./extensions.CtYBWgaa.js";import{t as g}from"./useCurrentUser.P9oYdQB3.js";import{t as _}from"./usePolicy.DQ9nYoUS.js";import{t as v}from"./useStores.DXwAR4yJ.js";import{t as y}from"./CodeWordBreak.CYmsb3-t.js";import{T as b}from"./vendor-react.Dqadvo43.js";var x=e(r()),S=b(),C=[y,...h(s)];function w({collection:e,readOnly:n}){let{documents:r,collections:i}=v(),{t:s}=a(),c=g({rejectOnEmpty:!1}),l=_(e),m=(0,x.useMemo)(()=>t(async t=>{try{await e.save({data:t(!1)})}catch(e){throw o.error(s(`Sorry, an error occurred saving the collection`)),e}},1e3),[e,s]);(0,x.useEffect)(()=>()=>{m.flush()},[m]);let h=(0,x.useRef)(null),y=h.current?.offsetHeight||0,b=(0,x.useMemo)(()=>({padding:`0 32px`,margin:`0 -32px`,paddingBottom:`calc(30vh - ${y}px)`}),[y]),w=(0,x.useCallback)(async t=>(await r.create({collectionId:e.id,data:u.getEmpty(),...t},{publish:!0})).path,[e,r]);return(0,S.jsxs)(S.Fragment,{children:[i.isSaving&&(0,S.jsx)(p,{}),(l.update||n)&&(0,S.jsx)(x.Suspense,{fallback:(0,S.jsx)(E,{children:`Loading…`}),children:(0,S.jsxs)(T,{children:[(0,S.jsx)(f,{defaultValue:e.data,onChange:m,placeholder:`${s(`Add a description`)}…`,extensions:C,maxLength:d.maxDescriptionLength,onCreateLink:w,canUpdate:l.update,readOnly:!l.update||n,userId:c?.id,editorStyle:b}),(0,S.jsx)(`div`,{ref:h})]})})]})}var T=i.div`
+  padding: 0 16px;
+
+  ${l(`tablet`)`
+    padding: 0;
+  `};
+`,E=i(m)`
+  color: ${c(`placeholder`)};
+  cursor: text;
+  min-height: 27px;
+`,D=n(w);export{D as t};

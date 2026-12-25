@@ -1,0 +1,1 @@
+import{t as e}from"./env.DFiVzB6Q.js";var t=[`https://app.getoutline.com`,`https://app.outline.dev`,`https://app.outline.dev:3000`].includes(e.URL);export{t};

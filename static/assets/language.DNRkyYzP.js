@@ -1,0 +1,1 @@
+import"./i18n.3rw8ByQG.js";import"./date.CQ34MbSV.js";function e(e,t){try{return new Intl.NumberFormat(t).format(e)}catch{return e.toString()}}function t(e){if(e)return n.has(e)?e:void 0}var n=new Set([`th`,`lo`,`km`,`my`,`hi`,`mr`,`ne`,`bn`,`gu`,`pa`,`te`,`ta`,`ml`,`si`,`bo`,`ar`,`fa`,`ur`,`he`,`am`,`mn`,`zh`,`ja`,`ko`]);export{t as n,e as t};

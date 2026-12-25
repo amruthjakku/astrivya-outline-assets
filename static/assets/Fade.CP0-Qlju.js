@@ -1,0 +1,3 @@
+import{i as e}from"./rolldown-runtime.9C0vUP4u.js";import{l as t,r as n}from"./vendor-styled.BwgTP6aH.js";import{o as r}from"./animations.DPKHaCx7.js";import{T as i}from"./vendor-react.Dqadvo43.js";var a=e(t()),o=i(),s=n.span`
+  animation: ${r} ${e=>e.timing||`250ms`} ease-in-out;
+`,c=({animate:e,children:t})=>{let[n]=(0,a.useState)(e);return n?(0,o.jsx)(s,{children:t}):(0,o.jsx)(o.Fragment,{children:t})};export{s as n,c as t};

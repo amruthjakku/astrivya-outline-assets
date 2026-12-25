@@ -1,0 +1,1 @@
+import{T as e,i as t}from"./vendor-react.Dqadvo43.js";import{t as n}from"./env.DFiVzB6Q.js";import{t as r}from"./useStores.DXwAR4yJ.js";import{p as i}from"./routeHelpers.orvlUwhp.js";var a=e(),o=()=>{let{auth:e}=r();return e.logout({userInitiated:!0,clearCache:!0}),n.OIDC_LOGOUT_URI||e.lastSignedIn===`oidc`?null:(0,a.jsx)(t,{to:i()})};export{o as default};

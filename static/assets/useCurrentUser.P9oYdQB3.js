@@ -1,0 +1,1 @@
+import{i as e}from"./rolldown-runtime.9C0vUP4u.js";import{t}from"./browser.60jxlZSD.js";import{t as n}from"./useStores.DXwAR4yJ.js";var r=e(t());function i({rejectOnEmpty:e=!0}={}){let{auth:t}=n();return e&&(0,r.default)(t.user,`user required`),t.user||void 0}export{i as t};

@@ -1,0 +1,1 @@
+import{r as e}from"./vendor-styled.BwgTP6aH.js";import{t}from"./Flex.Bv3wkDiz.js";var n=e(t).withConfig({shouldForwardProp:e=>![`spacing`].includes(e)}).attrs(e=>({column:!0,align:e.align??`center`,gap:e.spacing===void 0?8:e.spacing}))``;n.displayName=`VStack`;export{n as t};

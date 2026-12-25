@@ -1,0 +1,1 @@
+import{n as e,r as t}from"./index.es.BOF_apdn.js";function n(n,r){let i=n,{focused:a,...o}=t(i,r);return e(a,i),{focused:a,...o}}export{n as t};

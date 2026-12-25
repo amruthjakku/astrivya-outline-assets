@@ -1,0 +1,1 @@
+function e(...e){return`/settings`+(e.length>0?`/${e.join(`/`)}`:``)}function t(e){return`/settings/integrations/${e}`}function n(e,t,n){return e===n?t||`/`:t?`/s/${e}${t}`:`/s/${e}`}export{e as n,n as r,t};

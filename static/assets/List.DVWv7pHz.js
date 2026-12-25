@@ -1,0 +1,5 @@
+import"./rolldown-runtime.9C0vUP4u.js";import{T as e}from"./vendor-react.Dqadvo43.js";import{l as t,r as n}from"./vendor-styled.BwgTP6aH.js";import{t as r}from"./Button.CzFKK27X.js";import{t as i}from"./useTranslation.BGtxQGIs.js";import{t as a}from"./useStores.DXwAR4yJ.js";import{t as o}from"./Text.Dss-IlXm.js";import{t as s}from"./ConfirmationDialog.C4G0l4cg.js";import{t as c}from"./ConnectedIcon.BrAQOH2z.js";t();var l=e();function u({onClick:e,confirmationMessage:t,...n}){let{t:o}=i(),{dialogs:s}=a();return(0,l.jsx)(r,{icon:(0,l.jsx)(c,{}),neutral:!0,onClick:()=>{s.openModal({title:o(`Disconnect integration`),content:(0,l.jsx)(d,{confirmationMessage:t,onSubmit:e})})},...n,children:o(`Connected`)})}function d({confirmationMessage:e,onSubmit:t}){let{t:n}=i();return(0,l.jsx)(s,{onSubmit:t,submitText:n(`Disconnect`),savingText:`${n(`Disconnecting`)}…`,danger:!0,children:(0,l.jsx)(o,{as:`p`,type:`secondary`,children:e})})}var f=n.ol`
+  margin: 0;
+  padding: 0;
+  list-style: none;
+`;export{u as n,f as t};

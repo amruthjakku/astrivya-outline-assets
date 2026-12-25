@@ -1,0 +1,13 @@
+import{i as e}from"./rolldown-runtime.9C0vUP4u.js";import{r as t}from"./mobxreact.esm.DU7OAG4b.js";import{t as n}from"./lib.D-LW0i8N.js";import{t as r}from"./query-string.Cb4Q1Mj4.js";import{t as i}from"./useTranslation.BGtxQGIs.js";import{T as a,d as o,u as s}from"./vendor-react.Dqadvo43.js";import{l as c,r as l}from"./vendor-styled.BwgTP6aH.js";import{t as u}from"./FilterOptions.D-Xh2xGX.js";import{t as d}from"./filterOptions.CPPKb3sr.js";import{t as f}from"./Actions.C3xWEYZ_.js";import{t as p}from"./Empty.BlhB5f1R.js";import{t as m}from"./Flex.Bv3wkDiz.js";import{t as h}from"./Heading.DKGYuHJ5.js";import{t as g}from"./InputSearchPage.DSbCWXZw.js";import{t as _}from"./PaginatedDocumentList.63XBwv6L.js";import{t as v}from"./Scene.IRW3Wk77.js";import{t as y}from"./Subheading.D8QiJpSb.js";import{t as b}from"./useStores.DXwAR4yJ.js";import{t as x}from"./NewDocumentMenu.6DZGcde4.js";import{t as S}from"./DateFilter.CqfC_THZ.js";var C=n(),w=e(c()),T=a();function E(e){let{t}=i(),{onSelect:n,collectionId:r}=e,a=d(),o=(0,w.useMemo)(()=>[{key:``,label:t(`Any collection`),icon:(0,T.jsx)(C.CollectionIcon,{size:24})},...a.options],[a.options,t]);return(0,T.jsx)(u,{options:o,selectedKeys:[r],onSelect:n,defaultLabel:t(`Any collection`),showFilter:!0})}var D=t(E);function O(){let{t:e}=i(),{documents:t}=b(),n=s(),a=o(),c=new URLSearchParams(a.search),l=c.get(`collectionId`)||void 0,u=c.get(`dateFilter`)||void 0,d=e=>{n.replace({pathname:a.pathname,search:r.stringify({...r.parse(a.search),...e},{skipEmptyString:!0})})},m=l||u,w={dateFilter:u,collectionId:l};return(0,T.jsxs)(v,{icon:(0,T.jsx)(C.DraftsIcon,{}),title:e(`Drafts`),left:(0,T.jsx)(g,{source:`drafts`,label:e(`Search documents`)}),actions:(0,T.jsx)(f,{children:(0,T.jsx)(x,{})}),children:[(0,T.jsx)(h,{children:e(`Drafts`)}),(0,T.jsxs)(y,{sticky:!0,children:[e(`Documents`),(0,T.jsxs)(k,{children:[(0,T.jsx)(D,{collectionId:l,onSelect:e=>d({collectionId:e})}),(0,T.jsx)(S,{dateFilter:u,onSelect:e=>d({dateFilter:e})})]})]}),(0,T.jsx)(_,{empty:(0,T.jsx)(p,{children:e(m?`No documents found for your filters.`:`You don’t have any drafts at the moment.`)}),fetch:t.fetchDrafts,documents:t.drafts(w),options:w,showParentDocuments:!0,showCollection:!0})]})}var k=l(m)`
+  opacity: 0.85;
+  transition: opacity 100ms ease-in-out;
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  padding: 0 0 6px;
+  gap: 4px;
+
+  &:hover {
+    opacity: 1;
+  }
+`,A=t(O);export{A as default};

@@ -1,0 +1,1 @@
+import{i as e}from"./rolldown-runtime.9C0vUP4u.js";import{l as t}from"./vendor-styled.BwgTP6aH.js";var n=e(t()),r=(0,n.createContext)({pane:`primary`,isSplitView:!1,isFocused:!0});function i(){return(0,n.useContext)(r)}export{i as n,r as t};

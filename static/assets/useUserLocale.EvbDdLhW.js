@@ -1,0 +1,1 @@
+import{t as e}from"./useCurrentUser.P9oYdQB3.js";function t(){return e({rejectOnEmpty:!1})?.language}export{t};

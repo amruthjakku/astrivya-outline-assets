@@ -1,0 +1,1 @@
+import{i as e}from"./rolldown-runtime.9C0vUP4u.js";import{l as t}from"./vendor-styled.BwgTP6aH.js";import{w as n}from"./vendor-react.Dqadvo43.js";var r=e(t()),i=e(n()),a=r.createContext(void 0),o=()=>r.useContext(a);function s(e){let t=r.useContext(a);return(0,i.createPortal)(e.children,(e.toBody?null:t)??document.body)}export{a as n,o as r,s as t};

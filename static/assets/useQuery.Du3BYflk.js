@@ -1,0 +1,1 @@
+import{i as e}from"./rolldown-runtime.9C0vUP4u.js";import{l as t}from"./vendor-styled.BwgTP6aH.js";import{t as n}from"./useLocationSelector.CRlUUMQv.js";var r=e(t());function i(){let e=n(e=>e.search);return(0,r.useMemo)(()=>new URLSearchParams(e),[e])}export{i as t};

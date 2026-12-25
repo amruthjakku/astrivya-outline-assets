@@ -1,0 +1,1 @@
+import{v as e}from"./date.CQ34MbSV.js";import{t}from"./language.DNRkyYzP.js";import{t as n}from"./useUserLocale.EvbDdLhW.js";function r(){let r=n();return n=>r?t(n,e(r)):n.toString()}export{r as t};

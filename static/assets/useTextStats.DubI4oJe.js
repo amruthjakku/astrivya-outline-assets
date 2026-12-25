@@ -1,0 +1,2 @@
+function e(e){let t=n(e);return{words:t,characters:e.length,paragraphs:r(e),readingTime:Math.ceil(t/200)}}function t(t){return e(t)}function n(e){let t=e.trim();return t?t.replace(/-/g,` `).split(/\s+/g).length:0}function r(e){return e.split(`
+`).filter(e=>e.trim()).length}export{t as n,e as t};

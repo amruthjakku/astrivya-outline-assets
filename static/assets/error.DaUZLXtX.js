@@ -1,0 +1,1 @@
+function e(e){return e instanceof Error?e:Error(String(e))}function t(e){return e instanceof Error?e.message:String(e)}function n(e){if(typeof e==`object`&&e&&`id`in e)return typeof e.id==`string`?e.id:void 0}export{t as n,e as r,n as t};

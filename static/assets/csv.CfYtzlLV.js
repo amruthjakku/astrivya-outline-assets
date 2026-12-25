@@ -1,0 +1,4 @@
+var e=class{static sanitizeValue(e){return e?e.toString().replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F\u007F-\u009F]/gu,``).replace(/[\u200B-\u200D\uFEFF]/g,``).replace(/[\u202A-\u202E\u2066-\u2069]/g,``).replace(/^([+\-=@∑√∏<>＜＞≤≥＝≠±÷×])/u,`'$1`):``}static escapeCSVField(e){if(e==null)return``;let t=typeof e==`object`?JSON.stringify(e):String(e);return t.includes(`,`)||t.includes(`"`)||t.includes(`
+`)||t.includes(`\r`)?`"${t.replace(/"/g,`""`)}"`:t}static convertToCSV(e,t){return e.length===0?t.map(e=>String(e)).map(e=>this.escapeCSVField(this.sanitizeValue(e))).join(`,`)+`
+`:[t.map(e=>String(e)).map(e=>this.escapeCSVField(this.sanitizeValue(e))).join(`,`),...e.map(e=>t.map(t=>{let n=e[t],r=n==null?``:String(n);return this.escapeCSVField(this.sanitizeValue(r))}).join(`,`))].join(`
+`)}};export{e as t};

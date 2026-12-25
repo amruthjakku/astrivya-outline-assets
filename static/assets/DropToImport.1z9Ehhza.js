@@ -1,0 +1,13 @@
+import{i as e}from"./rolldown-runtime.9C0vUP4u.js";import{r as t}from"./mobxreact.esm.DU7OAG4b.js";import{t as n}from"./lib.D-LW0i8N.js";import{l as r,r as i}from"./vendor-styled.BwgTP6aH.js";import{t as a}from"./dist.wgJo2zlV.js";import{t as o}from"./useTranslation.BGtxQGIs.js";import{w as s}from"./Button.CzFKK27X.js";import{n as c}from"./error.DaUZLXtX.js";import{a as l,r as u}from"./files.fA3XwfDq.js";import{i as d}from"./types.DPenDmzg.js";import{t as f}from"./files.BLg58zcP.js";import{n as p,t as m}from"./DropzoneContainer.Dsy8COFF.js";import{t as h}from"./Flex.Bv3wkDiz.js";import{t as g}from"./LoadingIndicator.BhZ2Z64b.js";import{t as _}from"./Text.Dss-IlXm.js";import{t as v}from"./useStores.DXwAR4yJ.js";import{t as y}from"./ImportSteps.DC0EM5RG.js";import{T as b}from"./vendor-react.Dqadvo43.js";var x=n(),S=e(r()),C=b();function w({disabled:e,onSubmit:t,children:n,description:r,service:i}){let{t:p}=o(),{imports:m}=v(),[_,b]=(0,S.useState)(null),[x,w]=(0,S.useState)(!1),[k,A]=(0,S.useState)(0),j=e=>{e.length>1?s.error(p(`Please choose a single file to import`)):b(e[0])},M=async({destination:e,permission:n})=>{if(_){w(!0),A(0);try{let r=await u(_,{name:_.name,preset:l.WorkspaceImport,onProgress:e=>A(e)});await m.create({service:i},{attachmentId:r.id,permission:n,...e}),t(),s.message(_.name,{description:p(`Your import is being processed – you can safely leave this page`)})}catch(e){s.error(c(e))}finally{w(!1),A(0)}}},N=(0,S.useCallback)(()=>{s.error(p(`File not supported – please upload a valid ZIP file`))},[p]);return e?n:(0,C.jsxs)(C.Fragment,{children:[x&&(0,C.jsx)(g,{}),(0,C.jsx)(y,{upload:(0,C.jsxs)(C.Fragment,{children:[r,(0,C.jsx)(D,{as:`div`,type:`secondary`,children:(0,C.jsx)(a,{accept:T,onDropAccepted:j,onDropRejected:N,disabled:x,children:({getRootProps:e,getInputProps:t,isDragActive:r})=>(0,C.jsxs)(O,{...e(),$disabled:x,$isDragActive:r,tabIndex:-1,children:[(0,C.jsx)(`input`,{...t()}),(0,C.jsxs)(h,{align:`center`,gap:4,column:!0,children:[(0,C.jsx)(E,{size:32,color:`#fff`}),_?p(`${_.name} (${f(_.size)})`):n]})]})})})]}),canContinue:!!_,defaultPermission:d.ReadWrite,isSubmitting:x,submittingLabel:p(`Uploading {{progress}}%`,{progress:Math.min(99,Math.floor(k*100))}),onStart:M})]})}var T={"application/zip":[],"application/x-zip-compressed":[]},E=i(x.NewDocumentIcon)`
+  ${p}
+`,D=i(_)`
+  display: flex;
+  flex: 1;
+  margin-bottom: 12px;
+`,O=i(m)`
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  padding: 52px;
+`,k=t(w);export{k as t};

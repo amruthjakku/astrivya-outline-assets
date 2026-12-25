@@ -1,0 +1,1 @@
+var e=typeof window>`u`?{}:window.env;export{e as t};

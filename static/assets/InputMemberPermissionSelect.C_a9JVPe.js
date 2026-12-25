@@ -1,0 +1,3 @@
+import{i as e}from"./rolldown-runtime.9C0vUP4u.js";import{l as t,r as n}from"./vendor-styled.BwgTP6aH.js";import{t as r}from"./useTranslation.BGtxQGIs.js";import{s as i}from"./styles.cFejLbLY.js";import{t as a}from"./InputSelect.MC2far6H.js";import"./types.DPenDmzg.js";import{T as o}from"./vendor-react.Dqadvo43.js";var s=e(t()),c=o();function l(e){let{value:t,onChange:n,...i}=e,{t:a}=r(),o=s.useMemo(()=>e.permissions.reduce((e,t)=>(t.divider&&e.push({type:`separator`}),e.push({...t,type:`item`}),e),[]),[e.permissions]);return(0,c.jsx)(u,{options:o,value:t||`__empty__`,onChange:n,label:a(`Permissions`),labelHidden:!0,nude:!0,...i})}var u=n(a)`
+  color: ${i(`textSecondary`)};
+`;export{l as t};

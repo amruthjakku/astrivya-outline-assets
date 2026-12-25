@@ -1,0 +1,1 @@
+import{t as e}from"./useKeyDown.DUKL7t6J.js";function t({trigger:t,handler:n,metaKey:r,altKey:i,shiftKey:a,options:o}){return e(t,n,{...o,metaKey:r??o?.metaKey,altKey:i??o?.altKey,shiftKey:a??o?.shiftKey}),null}export{t};

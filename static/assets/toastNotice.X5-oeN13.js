@@ -1,0 +1,1 @@
+import{i as e}from"./rolldown-runtime.9C0vUP4u.js";import{l as t}from"./vendor-styled.BwgTP6aH.js";import{w as n}from"./Button.CzFKK27X.js";var r=e(t()),i=(0,r.createContext)({}),a=()=>(0,r.useContext)(i),o=(e,t=`info`)=>{switch(t){case`error`:n.error(e);return;case`success`:n.success(e);return;case`warning`:n.warning(e);return;default:n.message(e)}};export{i as n,a as r,o as t};

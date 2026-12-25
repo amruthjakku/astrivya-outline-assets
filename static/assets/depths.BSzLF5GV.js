@@ -1,0 +1,1 @@
+var e={toc:100,documentFooter:110,editorToolbar:750,header:800,sidebar:900,mobileSidebar:930,hoverPreview:950,overlay:2e3,modal:3e3,menu:4e3,toasts:5e3,popover:9e3,titleBarDivider:1e4,loadingIndicatorBar:2e4,commandBar:3e4,presentation:4e4,tooltip:5e4};export{e as t};

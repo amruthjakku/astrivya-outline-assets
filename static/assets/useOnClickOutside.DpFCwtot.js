@@ -1,0 +1,1 @@
+import{i as e}from"./rolldown-runtime.9C0vUP4u.js";import{l as t}from"./vendor-styled.BwgTP6aH.js";import{t as n}from"./useEventListener.DWpPMKe4.js";var r=e(t());function i(e,t,i={}){let a=r.useCallback(n=>{e.current&&!e.current.contains(n.target)&&t?.(n)},[e,t]);n(`pointerdown`,a,window,i),n(`touchstart`,a,window,i)}export{i as t};

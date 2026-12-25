@@ -1,0 +1,3 @@
+import{M as e}from"./vendor-es-toolkit.Cx1pY10s.js";import{r as t}from"./vendor-styled.BwgTP6aH.js";import{n}from"./Fade.CP0-Qlju.js";import{t as r}from"./Flex.Bv3wkDiz.js";import{t as i}from"./PlaceholderText.t48CG-wa.js";import{T as a}from"./vendor-react.Dqadvo43.js";var o=a(),s=({count:t,className:r,header:a,body:s})=>(0,o.jsx)(n,{children:e(t||2,e=>(0,o.jsxs)(c,{className:r,column:!0,auto:!0,children:[(0,o.jsx)(i,{...a,header:!0,delay:.2*e}),(0,o.jsx)(i,{...s,delay:.2*e})]},e))}),c=t(r)`
+  padding: 10px 0;
+`;export{s as t};

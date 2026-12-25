@@ -1,0 +1,1 @@
+import{t as e}from"./useLocationSelector.CRlUUMQv.js";function t(){return e(e=>e.state?.sidebarContext)}export{t};

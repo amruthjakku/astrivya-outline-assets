@@ -1,0 +1,1 @@
+import{t as e}from"./BaseForesightModule-Bmfn8kzE.r6MATwBP.js";var t=class extends e{};export{t};

@@ -1,0 +1,1 @@
+import{i as e}from"./rolldown-runtime.9C0vUP4u.js";import{t}from"./mobxreact.esm.DU7OAG4b.js";import{l as n}from"./vendor-styled.BwgTP6aH.js";var r=e(n());function i(){let{rootStore:e}=(0,r.useContext)(t);return e}export{i as t};

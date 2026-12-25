@@ -1,0 +1,1 @@
+import{w as e}from"./Button.CzFKK27X.js";import{n as t}from"./error.DaUZLXtX.js";import{r as n}from"./date.g9sztAAG.js";function r(t,r){e.success(r(`Public link copied to clipboard`),{description:t?.expiresAt?n(t.expiresAt,r):void 0})}function i(n){e.error(t(n))}export{r as n,i as t};

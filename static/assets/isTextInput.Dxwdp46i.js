@@ -1,0 +1,1 @@
+var e=[`input`,`select`,`button`,`textarea`];function t(t){return!(!t||!t.tagName||e.indexOf(t.tagName.toLowerCase())===-1&&t.attributes.getNamedItem(`role`)?.value!==`textbox`&&t.attributes.getNamedItem(`contenteditable`)?.value!==`true`)}export{t};

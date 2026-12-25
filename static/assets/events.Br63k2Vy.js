@@ -1,0 +1,1 @@
+var e=e=>{e.preventDefault()},t=e=>{e.stopPropagation()};export{t as n,e as t};

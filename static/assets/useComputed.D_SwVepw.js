@@ -1,0 +1,1 @@
+import{i as e}from"./rolldown-runtime.9C0vUP4u.js";import{c as t}from"./mobx.esm.CP23w0FS.js";import{l as n}from"./vendor-styled.BwgTP6aH.js";var r=e(n());function i(e,n=[]){return(0,r.useMemo)(()=>t(e),n).get()}export{i as t};

@@ -1,0 +1,1 @@
+import{r as e}from"./vendor-styled.BwgTP6aH.js";import{t}from"./Text.Dss-IlXm.js";var n=e(t).attrs({type:`tertiary`,selectable:!1})``;export{n as t};

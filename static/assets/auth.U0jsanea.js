@@ -1,0 +1,1 @@
+var e=function(e){return e.Admin=`admin`,e.Member=`member`,e.Viewer=`viewer`,e.Guest=`guest`,e}({}),t=function(e){return e.Read=`read`,e.Write=`write`,e.Create=`create`,e}({}),n=function(e){return e.API=`api`,e.APP=`app`,e.MCP=`mcp`,e.OAUTH=`oauth`,e}({}),r=function(e){return e.Web=`web`,e.Desktop=`desktop`,e}({});export{e as i,r as n,t as r,n as t};

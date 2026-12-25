@@ -1,0 +1,1 @@
+import{n as e}from"./lazyWithRetry.DfTCS9Kv.js";function t(t,n={}){let{retries:r,interval:i,exportName:a}=n,o=e(a?()=>t().then(e=>({default:e[a]})):t,r,i);return{Component:o,preload:o.preload}}export{t};
